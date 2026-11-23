@@ -121,7 +121,9 @@ window.SUBJECTS = {
               { id:'WA_5g_L4', title:'Lecture 4', author:'Mateusz Węglewski', year:2026, tags:[], description:'Express intro', coverUrl:'', url:'/webapps/grade5/lectures/WA_5g_L4.pdf', format:'PDF' },
               { id:'WA_5g_L5', title:'Lecture 5', author:'Mateusz Węglewski', year:2026, tags:[], description:'Express MVC', coverUrl:'', url:'/webapps/grade5/lectures/WA_5g_L5.pdf', format:'PDF' },
               { id:'WA_5g_L6', title:'Lecture 6', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lecture 6', coverUrl:'', url:'/webapps/grade5/lectures/WA_5g_L6.pdf', format:'PDF' },
-              { id:'WA_5g_L7', title:'Lecture 7', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lecture 7', coverUrl:'', url:'/webapps/grade5/lectures/WA_5g_L7.pdf', format:'PDF' }
+              { id:'WA_5g_L7', title:'Lecture 7', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lecture 7', coverUrl:'', url:'/webapps/grade5/lectures/WA_5g_L7.pdf', format:'PDF' },
+              { id:'WA_5g_L9', title:'Lecture 9', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lecture 9', coverUrl:'', url:'/webapps/grade5/lectures/WA_5g_l9.pdf', format:'PDF' },
+              { id:'WA_5g_L10', title:'Lecture 10', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lecture 10', coverUrl:'', url:'/webapps/grade5/lectures/WA_5g_l10.pdf', format:'PDF' }
             ]
           }
         }
