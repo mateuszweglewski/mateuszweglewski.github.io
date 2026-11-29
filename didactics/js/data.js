@@ -104,7 +104,8 @@ window.SUBJECTS = {
               { id:'WA_L4', title:'Lab 4', author:'Mateusz Węglewski', year:2026, tags:[], description:'Express MVC', coverUrl:'', url:'/webapps/grade5/laboratories/WA_labs_lab_4.pdf', format:'PDF' },
               { id:'WA_L5', title:'Lab 5', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lab 5', coverUrl:'', url:'/webapps/grade5/laboratories/WA_labs_lab_5.pdf', format:'PDF' },
               { id:'WA_L6', title:'Lab 6', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lab 6', coverUrl:'', url:'/webapps/grade5/laboratories/WA_labs_lab_6.pdf', format:'PDF' },
-              { id:'WA_L7', title:'Lab 7', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lab 7', coverUrl:'', url:'/webapps/grade5/laboratories/WA_labs_lab_7.pdf', format:'PDF' }
+              { id:'WA_L7', title:'Lab 7', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lab 7', coverUrl:'', url:'/webapps/grade5/laboratories/WA_labs_lab_7.pdf', format:'PDF' },
+              { id:'WA_L8', title:'Lab 8', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lab 8', coverUrl:'', url:'/webapps/grade5/laboratories/WA_labs_lab_8.pdf', format:'PDF' }
             ]
           },
           lectures: {
