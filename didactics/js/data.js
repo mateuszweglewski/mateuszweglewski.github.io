@@ -81,7 +81,8 @@ window.SUBJECTS = {
               { id:'WA_4g_l8', title:'Lecture 8', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lecture 8', coverUrl:'', url:'/webapps/grade4/lectures/WA_4g_l8.ipynb', format:'IPYNB' },
               { id:'WA_4g_l9', title:'Lecture 9', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lecture 9', coverUrl:'', url:'/webapps/grade4/lectures/WA_4g_l9.ipynb', format:'IPYNB' },
               { id:'WA_4g_l10', title:'Lecture 10', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lecture 10', coverUrl:'', url:'/webapps/grade4/lectures/WA_4g_l10.ipynb', format:'IPYNB' },
-              { id:'WA_4g_l11', title:'Lecture 11', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lecture 11', coverUrl:'', url:'/webapps/grade4/lectures/WA_4g_l11.ipynb', format:'IPYNB' }
+              { id:'WA_4g_l11', title:'Lecture 11', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lecture 11', coverUrl:'', url:'/webapps/grade4/lectures/WA_4g_l11.ipynb', format:'IPYNB' },
+              { id:'WA_4g_pyws', title:'Python Worksheet', author:'Mateusz Węglewski', year:2026, tags:[], description:'Python Worksheet', coverUrl:'', url:'/webapps/grade4/lectures/python_worksheet.pdf', format:'PDF' }
             ]
           }
         }
