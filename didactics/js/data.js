@@ -61,6 +61,7 @@ window.SUBJECTS = {
               { id:'WA4_L3', title:'Lab 3', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lab 3', coverUrl:'', url:'/webapps/grade4/laboratories/WA_labs_4lab_3.pdf', format:'PDF' },
               { id:'WA4_L4', title:'Lab 4', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lab 4', coverUrl:'', url:'/webapps/grade4/laboratories/WA_labs_4lab_4.pdf', format:'PDF' },
               { id:'WA4_L5', title:'Lab 5', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lab 5', coverUrl:'', url:'/webapps/grade4/laboratories/WA_labs_4lab_5.pdf', format:'PDF' },
+              { id:'WA4_L6', title:'Lab 6', author:'Mateusz Węglewski', year:2026, tags:[], description:'Lab 6', coverUrl:'', url:'/webapps/grade4/laboratories/WA_labs_4lab_6.ipynb', format:'IPYNB' },
               { id:'LC', title:'Linux CLI Cheetsheet', author:'Mateusz Węglewski', year:2026, tags:[], description:'Linux & Command Line', coverUrl:'', url:'/webapps/grade4/laboratories/linux_shell_cheatsheet.pdf', format:'PDF' }
             ]
           },
