@@ -288,3 +288,4 @@ dialog::backdrop { background: rgba(0,0,0,.6); backdrop-filter: blur(3px); }
 footer { border-top: 1px solid var(--border); color: var(--muted); padding: 22px 20px; text-align:center; font-size: 13px; }
 
 :focus-visible { outline: 2px solid color-mix(in srgb, var(--accent) 70%, white); outline-offset: 2px; }
+[hidden] { display: none !important; }
